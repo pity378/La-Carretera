@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LA CARRETERA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="menu">
+        <div class="menu-content">
+            <div class="logo">LA<span>CARRETERA</span></div>
+            <p class="subtitle">EL CARRETERA ES SUYO.</p>
+            <div class="menu-line"></div>
+            <h2>LISTO PARA EL LUGAR #1</h2>
+            <p>supera a tu rivales. Posee la pista.</p>
+            <button id="startbutton">EMPEZAR A JUGAR</button>
+            <div class="controls">
+                W / ↑ ACCELERATE<br>
+                A D / ← → STEER<br>
+                SPACE NITRO
+            </div>
+        </div>
+    </div>
+
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="hud">
+        <div class="hud-top">
+            <div>
+                <div class="label">POSICIÓN</div>
+                <div id="position">#1</div>
+            </div>
+            <div>
+                <div class="label">VUELTA</div>
+                <div id="lap">1 / 5</div>
+            </div>
+            <div>
+                <div class="label">TIEMPO</div>
+                <div id="timer">00:00.00</div>
+            </div>
+        </div>
+
+        <div class="hud-bottom">
+            <div class="speed">
+                <span id="speed">000</span>
+                <small>MPH</small>
+            </div>
+            <div class="nitro-container">
+                <div class="label">TURBO</div>
+                <div class="nitro-bar">
+                    <div id="nitroFill"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="countdown"></div>
+
+    <div id="finishScreen" class="hidden">
+        <h1>CARRERA COMPLETADA</h1>
+        <p id="finalTime"></p>
+        <button onclick="restartGame()">INTENTALO DENUEVO</button>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
